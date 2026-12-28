@@ -720,7 +720,7 @@ The model **only requests** the call. Your code (or the agent framework) runs th
 ### How they all fit together in one app
 
 ```
-Useraaaa question
+User question
    │
    ▼
 Prompt ◄── Memory (chat history)
